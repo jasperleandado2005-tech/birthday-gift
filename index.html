@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy 18th Birthday Edel 🎉</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Confetti Background Container -->
+  <div class="confetti-container"></div>
+
+  <h1> Happy 18th Birthday, Edel Maasim! </h1>
+
+  <!-- Animated Cake -->
+  <div class="cake-container">
+    <img src="https://c.tenor.com/8b7jfGD9lb8AAAAC/happy-birthday-birthday-cake.gif" 
+         alt="Birthday Cake" class="cake">
+         <img src="maslam.jpeg" alt="ledled">
+         <img src="https://www.gifcen.com/wp-content/uploads/2024/06/happy-birthday-gif-8.gif" alt="Birthday Cake">
+  </div>
+
+  <div class="balloons">
+    <div class="balloon" style="background:#fa1046"></div>
+    <div class="balloon" style="background:#f14506"></div>
+    <div class="balloon" style="background:#20ee83"></div>
+    <div class="balloon" style="background:#8435e6"></div>
+    <div class="balloon" style="background:#003ca3"></div>
+    <div class="balloon" style="background:#20ee83"></div>
+    <div class="balloon" style="background:#e9460a"></div>
+    <div class="balloon" style="background:#fa1046"></div>
+    <div class="balloon" style="background:#20ee83"></div>
+    <div class="balloon" style="background:#8435e6"></div>
+    <div class="balloon" style="background:#3100a2"></div>
+  </div>
+
+  <button class="button" id="revealBtn" onclick="toggleMessage()">Click to See My Message 💌</button>
+
+<div class="message" id="messageBox">
+  Dear Maslam,<br>
+  Happy happy birthday, Maslam!  I hope you become even kinder, and maybe bawasan ang pagiging OA mo hahaha jk . I also hope you continue serving the Lord even more, and be a role model to inspire others and become a way for them to know Him.
+When you encounter problems whether personal, family-related, or in school. Don’t forget to pray, because you know prayers always work in any situation. That’s it, just keep being “maasim” hahaha joke . Always take care of yourself. So,
+Happy birthday again! Enjoy your special day. If you don’t know it yet, I’m always here, always proud of who you truly are and whoever you’ll become.I'll always admire the person you are and the amazing person you're becoming. By the way, I put in a little effort so, I made this simple website as a small gift, I hope you liked it! 
+  
+</div>
+
+
+  <script>
+  function toggleMessage() {
+    const messageBox = document.getElementById('messageBox');
+    const button = document.getElementById('revealBtn');
+
+    if (messageBox.style.display === 'block') {
+      // Hide the message
+      messageBox.style.display = 'none';
+      button.textContent = "Click to See My Message ";
+    } else {
+      // Show the message
+      messageBox.style.display = 'block';
+      button.textContent = "Back ";
+    }
+  }
+
+  // Confetti generator (unchanged)
+  function createConfetti() {
+    const container = document.querySelector('.confetti-container');
+    const confetti = document.createElement('div');
+    confetti.classList.add('confetti-piece');
+
+    confetti.style.left = Math.random() * 100 + 'vw';
+    confetti.style.animationDuration = (Math.random() * 3 + 3) + 's';
+    confetti.style.opacity = Math.random();
+    confetti.style.transform = `rotate(${Math.random() * 360}deg)`;
+
+    container.appendChild(confetti);
+
+    setTimeout(() => {
+      confetti.remove();
+    }, 6000);
+  }
+
+  setInterval(createConfetti, 150);
+</script>
+
+</body>
+</html>
